@@ -11,36 +11,38 @@
 <h1 align="center">FilmCraft Pocket</h1>
 
 <p align="center">
-  <b>Video editing, color and sound — Unofficial Android Mobile Port by duplexspy</b><br>
+  <b>Video editing, color and sound — Unofficial Android Mobile Port (Teamwork by greed_x &amp; duplexspy)</b><br>
   Original pure-Rust non-linear video editor by Storyteller (storytold).
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/xyTRSa9SK"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://t.me/+hAhK5AnoAvI3Y2U1"><img src="https://img.shields.io/badge/Telegram-Join%20Chat-24A1DE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://github.com/duplexspy/filmcraft-pocket/releases/tag/v0.21.0-pocket"><img src="https://img.shields.io/badge/Release-v0.21.0--pocket-blue?style=for-the-badge&logo=android" alt="Release"></a>
+  <img src="https://img.shields.io/badge/Platform-Android%209.0%2B-green?style=for-the-badge&logo=android" alt="Platform: Android 9.0+">
+  <img src="https://img.shields.io/badge/Teamwork-greed__x%20%26%20duplexspy-purple?style=for-the-badge" alt="Teamwork: greed_x & duplexspy">
+  <img src="https://img.shields.io/badge/License-MIT%20%7C%20Apache--2.0-orange?style=for-the-badge" alt="License: MIT OR Apache-2.0">
 </p>
 
 <p align="center">
-  <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20%7C%20Apache--2.0-8b5cf6">
-  <img alt="Written in pure Rust" src="https://img.shields.io/badge/pure-Rust-6a3fd6?logo=rust&logoColor=white">
-  <img alt="Platform: Android Mobile" src="https://img.shields.io/badge/platform-Android%20Mobile-3DDC84?logo=android&logoColor=white">
-  <img alt="Porter: duplexspy" src="https://img.shields.io/badge/ported%20by-duplexspy-blueviolet">
+  <a href="https://github.com/duplexspy/filmcraft-pocket/releases"><img src="https://img.shields.io/github/downloads/duplexspy/filmcraft-pocket/total?style=for-the-badge&logo=github&label=Total%20Downloads&color=brightgreen" alt="Total Lifetime Downloads"></a>
+  <a href="https://github.com/duplexspy/filmcraft-pocket/releases/tag/v0.21.0-pocket"><img src="https://img.shields.io/github/downloads/duplexspy/filmcraft-pocket/v0.21.0-pocket/total?style=for-the-badge&label=v0.21.0%20Downloads&color=007ec6" alt="v0.21.0 Downloads"></a>
 </p>
 
+<p align="center">
+  <a href="https://discord.gg/4HdPTaREf"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://t.me/effectcraftport"><img src="https://img.shields.io/badge/Telegram-Join%20Chat-24A1DE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+</p>
 
 <p align="center">
-  <a href="https://github.com/duplexspy/filmcraft-pocket/releases/download/v0.5.0-pocket/filmcraft-pocket.apk"><b>📥 Download APK (v0.5.0-pocket)</b></a> ·
-  <a href="https://github.com/duplexspy/filmcraft-pocket/releases/download/v0.5.0-pocket/filmcraft-pocket.aab"><b>📦 Download AAB Bundle</b></a> ·
+  <a href="https://github.com/duplexspy/filmcraft-pocket/releases/download/v0.21.0-pocket/filmcraft-pocket-v0.21.0.apk"><b>📥 Download APK (v0.21.0-pocket)</b></a> ·
   <a href="https://github.com/duplexspy/filmcraft-pocket/releases"><b>All Releases</b></a>
 </p>
 
 > [!NOTE]
-> **FilmCraft Pocket** is the full-featured Android mobile port of FilmCraft by **duplexspy**.
-> - 📱 **Full Touch Drag & Pan:** Touch sliding and panning enabled across all panels, dialogs, drawers, and the timeline.
-> - 🎛️ **Mobile Responsive Layouts:** Responsive dialog widths, floating window auto-clamping, and touch-friendly sliders.
-> - ⌨️ **Mobile Editing Toolbar & Virtual Keyboard:** Instant shortcuts (Cut, Split, Ripple Delete, Undo/Redo, Zoom, Timeline Pan) directly on mobile.
-> - 💬 **Join our community:** [Discord](https://discord.gg/xyTRSa9SK) · [Telegram](https://t.me/+hAhK5AnoAvI3Y2U1)
-
+> **FilmCraft Pocket (v0.21.0)** is the unofficial Android mobile port & native overlay mod by **greed_x & duplexspy Teamwork**.
+> - ⌨️ **Full Laptop Keyboard (`KeyboardOp`):** 6-row laptop layout (`Esc`, `F1`–`F12`, QWERTY, `Caps Lock`, arrows, nav cluster, wide `Space`), sticky/locked modifiers (`Ctrl`, `Shift`, `Alt`, `Win`), `+Key` custom shortcut macros, opacity/scale sliders, and **IME** toggle.
+> - 🖱️ **Floating Virtual Mouse & Touchpad:** Crisp vector cursor, 1-finger move/tap (`LMB`), Double-Tap & Drag (`Grab`), 2-finger tap (`RMB`), 2-finger scroll, `L`/`Grab`/`R`/`M`/wheel buttons, and **FullPad** full-screen mode.
+> - ⚙️ **Live DPI Setting:** `AConfiguration_getDensity` override with presets (`Auto`, `120`–`640`), slider (`72`–`720`), exact input, and independent system-density mod UI scaling.
+> - 💬 **Join our community:** [Discord](https://discord.gg/4HdPTaREf) · [Telegram](https://t.me/effectcraftport)
 <br>
 
 <p align="center">

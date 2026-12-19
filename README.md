@@ -16,15 +16,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duplexspy/filmcraft-pocket/releases/tag/v0.21.0-pocket"><img src="https://img.shields.io/badge/Release-v0.21.0--pocket-blue?style=for-the-badge&logo=android" alt="Release"></a>
+  <a href="https://github.com/duplexspy/filmcraft-pocket/releases/latest"><img src="https://img.shields.io/github/v/release/duplexspy/filmcraft-pocket?style=for-the-badge&logo=android&label=Release&color=blue&cacheSeconds=300" alt="Latest Release"></a>
   <img src="https://img.shields.io/badge/Platform-Android%209.0%2B-green?style=for-the-badge&logo=android" alt="Platform: Android 9.0+">
   <img src="https://img.shields.io/badge/Teamwork-greed__x%20%26%20duplexspy-purple?style=for-the-badge" alt="Teamwork: greed_x & duplexspy">
   <img src="https://img.shields.io/badge/License-MIT%20%7C%20Apache--2.0-orange?style=for-the-badge" alt="License: MIT OR Apache-2.0">
 </p>
 
 <p align="center">
-  <a href="https://github.com/duplexspy/filmcraft-pocket/releases"><img src="https://img.shields.io/github/downloads/duplexspy/filmcraft-pocket/total?style=for-the-badge&logo=github&label=Total%20Downloads&color=brightgreen" alt="Total Lifetime Downloads"></a>
-  <a href="https://github.com/duplexspy/filmcraft-pocket/releases/tag/v0.21.0-pocket"><img src="https://img.shields.io/github/downloads/duplexspy/filmcraft-pocket/v0.21.0-pocket/total?style=for-the-badge&label=v0.21.0%20Downloads&color=007ec6" alt="v0.21.0 Downloads"></a>
+  <a href="https://github.com/duplexspy/filmcraft-pocket/releases"><img src="https://img.shields.io/github/downloads/duplexspy/filmcraft-pocket/total?style=for-the-badge&logo=github&label=Total%20Downloads&color=brightgreen&cacheSeconds=300" alt="Total Lifetime Downloads"></a>
+  <a href="https://github.com/duplexspy/filmcraft-pocket/releases/latest"><img src="https://img.shields.io/github/downloads/duplexspy/filmcraft-pocket/latest/total?style=for-the-badge&label=Latest%20Downloads&color=007ec6&cacheSeconds=300" alt="Latest Release Downloads"></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duplexspy/filmcraft-pocket/releases/download/v0.21.0-pocket/filmcraft-pocket-v0.21.0.apk"><b>📥 Download APK (v0.21.0-pocket)</b></a> ·
+  <a href="https://github.com/duplexspy/filmcraft-pocket/releases/latest"><b>📥 Download Latest APK</b></a> ·
   <a href="https://github.com/duplexspy/filmcraft-pocket/releases"><b>All Releases</b></a>
 </p>
 
@@ -44,6 +44,17 @@
 > - ⚙️ **Live DPI Setting:** `AConfiguration_getDensity` override with presets (`Auto`, `120`–`640`), slider (`72`–`720`), exact input, and independent system-density mod UI scaling.
 > - 💬 **Join our community:** [Discord](https://discord.gg/4HdPTaREf) · [Telegram](https://t.me/effectcraftport)
 <br>
+
+
+### 📊 Total Lifetime Downloads (All Releases)
+
+| Version | Release Tag | Package | Total Downloads |
+| :--- | :--- | :--- | :--- |
+| **Latest (Auto-Redirect)** | [`releases/latest`](https://github.com/duplexspy/filmcraft-pocket/releases/latest) | [Open Latest Release](https://github.com/duplexspy/filmcraft-pocket/releases/latest) | ![Latest downloads](https://img.shields.io/github/downloads/duplexspy/filmcraft-pocket/latest/total?style=flat-square&color=007ec6&label=latest&cacheSeconds=300) |
+| **v0.21.1 (FilmCraft 2)** | [`v0.21.1-pocket`](https://github.com/duplexspy/filmcraft-pocket/releases/tag/v0.21.1-pocket) | [`filmcraft-2-v0.21.1.apk`](https://github.com/duplexspy/filmcraft-pocket/releases/download/v0.21.1-pocket/filmcraft-2-v0.21.1.apk) | ![v0.21.1 downloads](https://img.shields.io/github/downloads/duplexspy/filmcraft-pocket/v0.21.1-pocket/total?style=flat-square&color=blue&label=downloads&cacheSeconds=300) |
+| **v0.21.0** | [`v0.21.0-pocket`](https://github.com/duplexspy/filmcraft-pocket/releases/tag/v0.21.0-pocket) | [`filmcraft-pocket-v0.21.0.apk`](https://github.com/duplexspy/filmcraft-pocket/releases/download/v0.21.0-pocket/filmcraft-pocket-v0.21.0.apk) | ![v0.21.0 downloads](https://img.shields.io/github/downloads/duplexspy/filmcraft-pocket/v0.21.0-pocket/total?style=flat-square&color=blue&label=downloads&cacheSeconds=300) |
+| **v0.5.0** | [`v0.5.0-pocket`](https://github.com/duplexspy/filmcraft-pocket/releases/tag/v0.5.0-pocket) | [`filmcraft-pocket.apk`](https://github.com/duplexspy/filmcraft-pocket/releases/download/v0.5.0-pocket/filmcraft-pocket.apk) | ![v0.5.0 downloads](https://img.shields.io/github/downloads/duplexspy/filmcraft-pocket/v0.5.0-pocket/total?style=flat-square&color=blue&label=downloads&cacheSeconds=300) |
+| **Lifetime Total (Every Release)** | All Tags | Combined Releases | ![Total lifetime downloads](https://img.shields.io/github/downloads/duplexspy/filmcraft-pocket/total?style=flat-square&color=brightgreen&label=total&cacheSeconds=300) |
 
 <p align="center">
   <img src="docs/images/filmcraft-hero.png" alt="FilmCraft in the Color workspace, mid-way through an Apollo 11 documentary cut from NASA footage: the Program monitor on the Saturn V clearing the launch tower with a Launch Complex 39A lower third and an air-to-ground subtitle, Effect Controls with Lumetri and Scale keyframes on the shot, the Lumetri Color panel, bins of NASA selects, and a timeline with 49 picture cuts, B-roll, titles, a caption track, mission audio, a ducked music bed, named markers, a rendered section and live loudness meters" width="100%">
